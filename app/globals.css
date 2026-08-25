@@ -1,26 +1,179 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --font-heading: var(--font-playfair), serif;
+    --font-body: var(--font-inter), sans-serif;
+    --font-handwritten: var(--font-cursive), cursive;
+    
+    --color-midnight: #07050d;
+    --color-burgundy: #4a041c;
+    --color-wine: #72092c;
+    --color-rose: #e11d48;
+    --color-champagne: #fef08a;
+    --color-gold: #fbbf24;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Typography Utilities */
+.font-heading {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-cursive {
+  font-family: var(--font-cursive), cursive;
+}
+
+/* Fluid Heading Clamping */
+.heading-clamp-xl {
+  font-size: clamp(2.75rem, 7vw, 6.5rem);
+  line-height: 1.08;
+}
+
+.heading-clamp-lg {
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
+  line-height: 1.15;
+}
+
+.heading-clamp-md {
+  font-size: clamp(1.75rem, 3.5vw, 3rem);
+  line-height: 1.2;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(18, 10, 24, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(225, 29, 72, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(28, 14, 38, 0.8);
+  border-color: rgba(251, 191, 36, 0.35);
+  box-shadow: 0 12px 40px 0 rgba(114, 9, 44, 0.35);
+}
+
+/* 3D Flip Card Perspective */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Glowing Elements */
+.glow-burgundy {
+  box-shadow: 0 0 25px rgba(114, 9, 44, 0.5), 0 0 50px rgba(74, 4, 28, 0.3);
+}
+
+.glow-champagne {
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.4), 0 0 40px rgba(225, 29, 72, 0.25);
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(251, 191, 36, 0.5), 0 0 40px rgba(225, 29, 72, 0.4);
+}
+
+.glow-text-rose {
+  text-shadow: 0 0 20px rgba(225, 29, 72, 0.6), 0 0 40px rgba(114, 9, 44, 0.4);
+}
+
+/* Orbiting Animation for Chapter 27 */
+@keyframes orbit {
+  from {
+    transform: rotate(0deg) translateX(var(--orbit-radius, 140px)) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(var(--orbit-radius, 140px)) rotate(-360deg);
+  }
+}
+
+.animate-orbit {
+  animation: orbit var(--orbit-duration, 20s) linear infinite;
+}
+
+/* Candle Flame Flicker Keyframes */
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1deg);
+    opacity: 0.95;
+    filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.9));
+  }
+  25% {
+    transform: scale(1.08, 0.94) rotate(2deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 18px rgba(245, 158, 11, 1));
+  }
+  50% {
+    transform: scale(0.95, 1.05) rotate(-2deg);
+    opacity: 0.88;
+    filter: drop-shadow(0 0 10px rgba(225, 29, 72, 0.8));
+  }
+  75% {
+    transform: scale(1.04, 0.98) rotate(1deg);
+    opacity: 0.98;
+    filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.95));
+  }
+}
+
+.animate-flame {
+  animation: flameFlicker 1.8s ease-in-out infinite;
+}
+
+/* Shimmer Line */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-shimmer {
+  animation: shimmer 3s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07050d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a041c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #72092c;
+}
+
+/* Reduced Motion Accessibility Overrides */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

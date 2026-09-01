@@ -22,7 +22,7 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  title: "Happy 27th Birthday, My Love | A Digital Love Story",
+  title: "Happy Birthday",
   description: "A personal love story, interactive birthday experience, and cinematic gift for my husband's 27th birthday.",
   keywords: ["Birthday", "27th Birthday", "Love Story", "Husband Birthday", "Interactive Gift"],
   authors: [{ name: "Your Love" }],

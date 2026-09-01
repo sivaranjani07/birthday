@@ -3,7 +3,7 @@
 import React from "react";
 import { GlassCard } from "../ui/GlassCard";
 import { GlowButton } from "../ui/GlowButton";
-import { Heart, Sparkles, RefreshCw } from "lucide-react";
+import { Heart, RefreshCw } from "lucide-react";
 
 interface QuizResultProps {
   score: number;
@@ -40,7 +40,7 @@ export const QuizResult: React.FC<QuizResultProps> = ({ score, total, onRestart 
             const el = document.getElementById("letter");
             if (el) el.scrollIntoView({ behavior: "smooth" });
           }}
-          icon={<Sparkles size={18} />}
+          icon={<Heart size={18} className="fill-white" />}
         >
           Read My Letter →
         </GlowButton>

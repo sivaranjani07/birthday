@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { GlowButton } from "../ui/GlowButton";
-import { Sparkles, Heart } from "lucide-react";
+import { Heart } from "lucide-react";
 
 interface BirthdayIntroProps {
   onEnter: () => void;
@@ -16,7 +16,7 @@ export const BirthdayIntro: React.FC<BirthdayIntroProps> = ({ onEnter }) => {
     { text: "Hey Love ❤️", sub: "Take a deep breath...", delay: 2200 },
     { text: "I made something special for you...", sub: "Just for your eyes", delay: 2500 },
     { text: "Because today isn't just another day.", sub: "It's a celebration of you", delay: 2500 },
-    { text: "It's YOUR day.", sub: "Your 27th Chapter Begins ✨", delay: 2800 },
+    { text: "It's YOUR day.", sub: "Your 27th Chapter Begins ❤️", delay: 2800 },
   ];
 
   useEffect(() => {
@@ -40,13 +40,13 @@ export const BirthdayIntro: React.FC<BirthdayIntroProps> = ({ onEnter }) => {
       {/* Ambient Pulsing Halo */}
       <div className="absolute w-[500px] h-[500px] bg-rose-600/10 rounded-full blur-[140px] animate-pulse pointer-events-none" />
 
-      {/* Floating Sparkle Icons */}
+      {/* Floating Heart Icons */}
       <motion.div
         animate={{ y: [-10, 10, -10], rotate: [0, 15, -15, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-20 left-12 text-amber-300/40 pointer-events-none"
+        className="absolute top-20 left-12 text-rose-400/40 pointer-events-none"
       >
-        <Sparkles size={36} />
+        <Heart size={32} />
       </motion.div>
 
       <motion.div
@@ -87,7 +87,7 @@ export const BirthdayIntro: React.FC<BirthdayIntroProps> = ({ onEnter }) => {
             transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
             className="relative z-20 mt-12"
           >
-            <GlowButton size="lg" onClick={onEnter} icon={<Sparkles className="w-5 h-5 text-amber-300" />}>
+            <GlowButton size="lg" onClick={onEnter} icon={<Heart className="w-5 h-5 text-rose-400 fill-rose-400" />}>
               Enter Your Birthday Surprise →
             </GlowButton>
           </motion.div>

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles, ChevronDown, Heart } from "lucide-react";
+import { ChevronDown, Heart } from "lucide-react";
 import { birthdayData } from "@/data/birthday";
 
 export const HeroSection: React.FC = () => {
@@ -57,7 +57,7 @@ export const HeroSection: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-950/70 border border-rose-500/30 text-rose-200 text-sm tracking-widest uppercase mb-6 shadow-[0_0_20px_rgba(225,29,72,0.3)]"
         >
-          <Sparkles className="w-4 h-4 text-amber-300 animate-spin" />
+          <Heart className="w-4 h-4 text-rose-400 fill-rose-400 animate-pulse" />
           <span>{greeting}</span>
         </motion.div>
 

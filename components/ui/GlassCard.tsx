@@ -25,10 +25,10 @@ export const GlassCard: React.FC<GlassCardProps> = ({
 
   return (
     <motion.div
-      whileHover={glowOnHover ? { y: -4, borderColor: "rgba(251, 191, 36, 0.4)" } : undefined}
+      whileHover={glowOnHover ? { y: -4 } : undefined}
       transition={{ duration: 0.3, ease: "easeOut" }}
       className={`relative rounded-2xl border transition-all duration-300 overflow-hidden ${intensityStyles[intensity]} ${
-        glowOnHover ? "hover:shadow-[0_0_30px_rgba(114,9,44,0.45)]" : ""
+        glowOnHover ? "hover:border-amber-400/40 hover:shadow-[0_0_30px_rgba(114,9,44,0.45)]" : ""
       } ${className}`}
       {...props}
     >

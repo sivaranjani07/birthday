@@ -13,7 +13,7 @@ const navItems: NavItem[] = [
   { id: "home", label: "Home" },
   { id: "story", label: "Story" },
   { id: "memories", label: "Memories" },
-  { id: "reasons", label: "Reasons" },
+  { id: "cricket", label: "Hand Cricket" },
   { id: "cards", label: "Cards" },
   { id: "quiz", label: "Quiz" },
   { id: "letter", label: "Letter" },

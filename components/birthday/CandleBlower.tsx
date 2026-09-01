@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { GlowButton } from "../ui/GlowButton";
-import { Mic, Sparkles, MicOff } from "lucide-react";
+import { Mic, Flame, MicOff } from "lucide-react";
 
 interface CandleBlowerProps {
   onBlowOut: () => void;
@@ -57,7 +57,7 @@ export const CandleBlower: React.FC<CandleBlowerProps> = ({ onBlowOut, disabled 
       checkVolume();
     } catch (err) {
       console.warn("Microphone access failed or denied:", err);
-      setMicError("Microphone permission unavailable. Use the blow button below ✨");
+      setMicError("Microphone permission unavailable. Use the blow button below ❤️");
       stopListening();
     }
   };
@@ -107,9 +107,9 @@ export const CandleBlower: React.FC<CandleBlowerProps> = ({ onBlowOut, disabled 
           onBlowOut();
         }}
         disabled={disabled}
-        icon={<Sparkles className="w-5 h-5 text-amber-300" />}
+        icon={<Flame className="w-5 h-5 text-rose-400" />}
       >
-        Blow it out ✨
+        Blow it out 🕯️
       </GlowButton>
 
       {micError && (

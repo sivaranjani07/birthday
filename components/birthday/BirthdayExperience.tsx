@@ -7,7 +7,7 @@ import { FloatingNavigation } from "./FloatingNavigation";
 import { HeroSection } from "./HeroSection";
 import { StorySection } from "./StorySection";
 import { MemorySection } from "./MemorySection";
-import { LoveReasonsSection } from "./LoveReasonsSection";
+import { HandCricketSection } from "./HandCricketSection";
 import { FlipCardsSection } from "./FlipCardsSection";
 import { CoupleQuiz } from "./CoupleQuiz";
 import { LoveLetterSection } from "./LoveLetterSection";
@@ -37,7 +37,7 @@ export const BirthdayExperience: React.FC = () => {
         <HeroSection />
         <StorySection />
         <MemorySection />
-        <LoveReasonsSection />
+        <HandCricketSection />
         <FlipCardsSection />
         <CoupleQuiz />
         <LoveLetterSection />

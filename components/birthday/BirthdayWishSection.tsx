@@ -3,7 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { SectionReveal } from "../ui/SectionReveal";
-import { Sparkles, Heart } from "lucide-react";
+import { Heart } from "lucide-react";
 import { birthdayData } from "@/data/birthday";
 
 export const BirthdayWishSection: React.FC = () => {
@@ -20,7 +20,7 @@ export const BirthdayWishSection: React.FC = () => {
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-950/70 border border-rose-500/30 text-rose-300 text-xs tracking-widest uppercase"
         >
-          <Sparkles className="w-4 h-4 text-amber-300" />
+          <Heart className="w-4 h-4 text-rose-400 fill-rose-400" />
           <span>{wishes[0]}</span>
         </motion.div>
 
@@ -46,7 +46,7 @@ export const BirthdayWishSection: React.FC = () => {
               transition={{ duration: 0.5, delay: 0.5 + i * 0.2 }}
               className="px-5 py-2 rounded-full glass-panel border border-amber-400/30 text-amber-200 text-base md:text-lg font-medium shadow-md"
             >
-              ✨ {wishes[idx]}
+              ❤️ {wishes[idx]}
             </motion.span>
           ))}
         </div>

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
+import { Heart } from "lucide-react";
 
 interface FlipCardProgressProps {
   count: number;
@@ -15,7 +15,7 @@ export const FlipCardProgress: React.FC<FlipCardProgressProps> = ({ count, total
   return (
     <div className="flex flex-col items-center max-w-xs mx-auto mb-10">
       <div className="flex items-center gap-2 mb-2 text-sm font-medium text-amber-200 tracking-wide">
-        <Sparkles size={16} className="text-amber-400" />
+        <Heart size={16} className="text-rose-500 fill-rose-500" />
         <span>
           {count} / {total} discovered ❤️
         </span>

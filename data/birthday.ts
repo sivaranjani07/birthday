@@ -44,6 +44,7 @@ export interface QuizQuestionData {
 export interface BirthdayData {
   husbandName: string;
   age: number;
+  unlockDateTime: string;
   hero: {
     greeting: string;
     title: string;
@@ -83,6 +84,7 @@ export interface BirthdayData {
 export const birthdayData: BirthdayData = {
   husbandName: "My Love",
   age: 27,
+  unlockDateTime: "2026-09-02T00:00:00",
 
   hero: {
     greeting: "Hey Love ❤️",
@@ -96,26 +98,26 @@ export const birthdayData: BirthdayData = {
       id: "beginning",
       tag: "THE BEGINNING",
       title: "The Day Our Story Started",
-      subtitle: "When destiny brought us together",
-      description: "It started with a glance, a simple hello, and a conversation that felt like coming home. I didn't know then that my whole world was changing for the better.",
+      subtitle: "It all started with a record note in C Block.",
+      description: "It started with something as simple as a record note and a sign in C Block. Neither of us knew that such a small moment would become the beginning of everything. From that little moment to where we are today, we've come a very long way.",
       date: "Milestone 01",
       iconName: "Sparkles",
     },
     {
       id: "first-memory",
       tag: "THE FIRST MEMORY",
-      title: "One of Those Unforgettable Days",
-      subtitle: "When I knew you were the one",
-      description: "That quiet evening when we lost track of time talking about everything and nothing. I looked at your smile and realized I never wanted to be anywhere else.",
+      title: "Our First Movie Together",
+      subtitle: "June 16 & our first movie.",
+      description: "There are so many memories I could choose from, but I'll always remember June 16. It may have been just a normal day, but today, it's one of those little memories that I never want to forget. I hope you haven't forgotten it either. ❤️ Our first movie together — Ponniyin Selvan 2.",
       date: "Milestone 02",
       iconName: "Heart",
     },
     {
       id: "best-days",
       tag: "THE BEST DAYS",
-      title: "Adventures & Quiet Moments",
-      subtitle: "So many memories to fit into one heart",
-      description: "From spontaneous late-night food runs to road trips where we sang out of tune, every ordinary moment became extraordinary simply because I shared it with you.",
+      title: "10 Minutes That Took an Hour",
+      subtitle: "When even a few minutes with you felt worth the journey.",
+      description: "Just to have a 10-minute conversation and one tea in Alandur, you'd travel for an hour. And for just 20 minutes together at Tiruvanmiyur Beach, somehow the distance never mattered. Somewhere along the way, those little conversations became some of my favourite memories.",
       date: "Milestone 03",
       iconName: "Compass",
     },
@@ -123,8 +125,8 @@ export const birthdayData: BirthdayData = {
       id: "today",
       tag: "TODAY & FOREVER",
       title: "Celebrating 27 Years of You",
-      subtitle: "And here we are...",
-      description: "Today, we celebrate the man you are—kind, hilarious, resilient, and endlessly loving. Looking back at our journey, my favorite story will always be us.",
+      subtitle: "And somehow, we're here.",
+      description: "From a record note in C Block to movies, tea, beaches, long rides and our first bike — look at us now. So many little moments have quietly become our story. And if I could go back and live it all again, I'd choose every little beginning, every long journey, and every ordinary day with you. Because my favourite part of this story will always be us. ❤️",
       date: "Chapter 27",
       iconName: "Flame",
     },

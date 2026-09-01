@@ -7,7 +7,7 @@ import { SectionReveal } from "../ui/SectionReveal";
 import { GlowButton } from "../ui/GlowButton";
 import { Confetti } from "../effects/Confetti";
 import { Fireworks } from "../effects/Fireworks";
-import { Heart, Sparkles } from "lucide-react";
+import { Heart } from "lucide-react";
 import { birthdayData } from "@/data/birthday";
 
 export const FinalSurprise: React.FC = () => {
@@ -37,7 +37,7 @@ export const FinalSurprise: React.FC = () => {
             {teaserTitle}
           </motion.h2>
 
-          <GlowButton size="lg" onClick={handleOpenSurprise} icon={<Sparkles size={20} />}>
+          <GlowButton size="lg" onClick={handleOpenSurprise} icon={<Heart size={20} className="fill-white" />}>
             {buttonText}
           </GlowButton>
         </div>

@@ -3,7 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { GlassCard } from "../ui/GlassCard";
-import { Sparkles, Heart, Compass, Flame } from "lucide-react";
+import { Heart, Compass, Flame, Star } from "lucide-react";
 import { StoryItem } from "@/data/birthday";
 
 interface TimelineItemProps {
@@ -17,7 +17,7 @@ export const TimelineItem: React.FC<TimelineItemProps> = ({ item, index }) => {
   const renderIcon = (name: string) => {
     switch (name) {
       case "Sparkles":
-        return <Sparkles className="w-5 h-5 text-amber-300" />;
+        return <Star className="w-5 h-5 text-amber-300 fill-amber-300/40" />;
       case "Heart":
         return <Heart className="w-5 h-5 text-rose-400 fill-rose-400/30" />;
       case "Compass":
@@ -25,7 +25,7 @@ export const TimelineItem: React.FC<TimelineItemProps> = ({ item, index }) => {
       case "Flame":
         return <Flame className="w-5 h-5 text-rose-500" />;
       default:
-        return <Sparkles className="w-5 h-5 text-amber-300" />;
+        return <Heart className="w-5 h-5 text-rose-400 fill-rose-400/30" />;
     }
   };
 
